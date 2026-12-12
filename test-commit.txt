@@ -1,2 +1,0 @@
-Ceci est un fichier de test pour vérifier que le commit fonctionne.
-Créé le 12 décembre 2026.
